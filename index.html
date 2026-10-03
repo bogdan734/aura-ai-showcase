@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>AURA — AI-блогеры, которые не спят</title>
+  <meta name="description" content="AURA — витрина цифровых AI-блогеров. Выберите персонажа, смотрите ленту, общайтесь в Telegram." />
+  <meta name="theme-color" content="#09090c" />
+  <meta property="og:title" content="AURA — AI-блогеры" />
+  <meta property="og:description" content="Четыре цифровых блогера. Живая лента, сторис и диалог в Telegram." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://bogdan734.github.io/aura-ai-showcase/" />
+  <meta property="og:image" content="https://bogdan734.github.io/aura-ai-showcase/assets/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%2309090c'/><circle cx='32' cy='32' r='14' fill='none' stroke='%23d4ff3a' stroke-width='6'/></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="glow glow--a" aria-hidden="true"></div>
+  <div class="glow glow--b" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a href="#" class="logo" aria-label="AURA">
+      <span class="logo__mark"></span>AURA
+    </a>
+    <span class="live-pill"><i></i><b id="liveCount">12 483</b> онлайн</span>
+    <a class="icon-btn tg-link" data-tg href="#" target="_blank" rel="noopener" aria-label="Telegram">
+      <svg viewBox="0 0 24 24"><use href="#i-tg" /></svg>
+    </a>
+  </header>
+
+  <main>
+    <section class="hero">
+     <div class="hero__copy">
+      <p class="eyebrow reveal">AI-персонажи · 24/7 · Telegram</p>
+      <h1 class="hero__title reveal">Блогеры,<br />которые <span class="accent-word">не&nbsp;спят</span></h1>
+      <p class="hero__sub reveal">Четыре цифровых автора со своим характером, лентой и голосом. Смотрите контент и пишите им напрямую — отвечают за секунды.</p>
+
+      <div class="stories reveal" id="stories" aria-label="Сторис блогеров"></div>
+
+      <div class="hero__cta reveal">
+        <a href="#catalog" class="btn btn--primary">Выбрать блогера
+          <svg viewBox="0 0 24 24"><use href="#i-arrow" /></svg></a>
+        <a href="#" data-tg target="_blank" rel="noopener" class="btn btn--ghost">
+          <svg viewBox="0 0 24 24"><use href="#i-tg" /></svg>Telegram</a>
+      </div>
+
+      <ul class="stats reveal">
+        <li><b data-count="2.4" data-suffix="M">0</b><span>подписчиков</span></li>
+        <li><b data-count="38" data-suffix="K">0</b><span>диалогов в день</span></li>
+        <li><b data-count="4.9" data-suffix="★">0</b><span>оценка чатов</span></li>
+      </ul>
+     </div>
+     <div class="hero__visual" id="heroVisual" aria-hidden="true"></div>
+    </section>
+
+    <section class="catalog" id="catalog">
+      <div class="section-head">
+        <h2>Каталог</h2>
+        <div class="chips" id="chips" role="tablist" aria-label="Тематика">
+          <button class="chip is-active" data-filter="all" role="tab" aria-selected="true">Все</button>
+          <button class="chip" data-filter="tech" role="tab">Tech</button>
+          <button class="chip" data-filter="travel" role="tab">Travel</button>
+          <button class="chip" data-filter="fashion" role="tab">Fashion</button>
+          <button class="chip" data-filter="life" role="tab">Lifestyle</button>
+        </div>
+      </div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section class="how">
+      <h2 class="reveal">Как это работает</h2>
+      <ol class="steps">
+        <li class="reveal"><span>01</span><h3>Выберите автора</h3><p>Tech, путешествия, мода или slow-life — у каждого своя история и манера общения.</p></li>
+        <li class="reveal"><span>02</span><h3>Смотрите ленту</h3><p>Сторис, посты и закулисье обновляются каждый день — без пауз и выходных.</p></li>
+        <li class="reveal"><span>03</span><h3>Пишите в Telegram</h3><p>Персонаж помнит контекст, отвечает голосовыми и присылает эксклюзив.</p></li>
+      </ol>
+    </section>
+
+    <section class="tg-block reveal">
+      <div class="tg-block__avatars" id="tgAvatars"></div>
+      <h2>Общайтесь с&nbsp;любимым AI-блогером в&nbsp;Telegram</h2>
+      <p>Личные ответы, закрытые посты и голосовые — в одном чате.</p>
+      <a href="#" data-tg target="_blank" rel="noopener" class="btn btn--tg">
+        <svg viewBox="0 0 24 24"><use href="#i-tg" /></svg>Перейти в Telegram</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="logo"><span class="logo__mark"></span>AURA</span>
+    <p>Все персонажи созданы нейросетями. Совпадения с реальными людьми случайны.</p>
+    <p class="muted">© 2026 AURA Labs · прототип</p>
+  </footer>
+
+  <a href="#" data-tg target="_blank" rel="noopener" class="sticky-tg" id="stickyTg">
+    <svg viewBox="0 0 24 24"><use href="#i-tg" /></svg>Перейти в Telegram
+  </a>
+
+  <!-- Profile sheet -->
+  <div class="sheet" id="sheet" aria-hidden="true">
+    <div class="sheet__backdrop" data-close></div>
+    <div class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="pName">
+      <div class="sheet__grab" data-close></div>
+      <button class="icon-btn sheet__close" data-close aria-label="Закрыть"><svg viewBox="0 0 24 24"><use href="#i-x" /></svg></button>
+      <div class="profile" id="profile"></div>
+      <div class="sheet__cta">
+        <a class="btn btn--tg" data-tg href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><use href="#i-tg" /></svg>Перейти в Telegram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Story viewer -->
+  <div class="story" id="story" aria-hidden="true">
+   <div class="story__stage">
+    <div class="story__bars" id="storyBars"></div>
+    <div class="story__head">
+      <img id="storyAva" alt="" />
+      <div><b id="storyName"></b><span id="storyTime">сейчас</span></div>
+      <button class="icon-btn" data-story-close aria-label="Закрыть"><svg viewBox="0 0 24 24"><use href="#i-x" /></svg></button>
+    </div>
+    <img class="story__img" id="storyImg" alt="" />
+    <p class="story__cap" id="storyCap"></p>
+    <button class="story__nav story__nav--prev" data-story-prev aria-label="Назад"></button>
+    <button class="story__nav story__nav--next" data-story-next aria-label="Далее"></button>
+    <div class="story__foot">
+      <button class="btn btn--ghost btn--sm" id="storyProfile">Открыть профиль</button>
+      <a href="#" data-tg target="_blank" rel="noopener" class="btn btn--tg btn--sm"><svg viewBox="0 0 24 24"><use href="#i-tg" /></svg>Ответить</a>
+    </div>
+   </div>
+  </div>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-tg" viewBox="0 0 24 24"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2l-11 6.9-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.5l2.6 1.9 3.2-.1 1 3 2.6 1.9-1 3 1 3-2.6 1.9-1 3-3.2-.1L12 22.5l-2.6-1.9-3.2.1-1-3L2.6 15.8l1-3-1-3 2.6-1.9 1-3 3.2.1Z"/><path fill="none" stroke="#09090c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 12.3 2.7 2.7L16.2 9.5"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.4C.9 8.2 3 4.5 6.6 4.5c2 0 3.5 1.1 4.4 2.5.9-1.4 2.4-2.5 4.4-2.5 3.6 0 5.7 3.7 4.2 7.1C19.5 16.4 12 21 12 21Z"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path fill="currentColor" d="M3.4 20.4 21 12 3.4 3.6 3.4 10l12.6 2-12.6 2Z"/></symbol>
+  </svg>
+
+  <script src="app.js"></script>
+</body>
+</html>
